@@ -1,7 +1,3 @@
-# JSON Flow
-
----
-
 **JSON Flow** is a free and open source Visual Studio Code extension that transforms your JSON files—and other supported formats—into interactive, node-based graphs. Designed for developers, data analysts, and tech enthusiasts, JSON Flow empowers you to visually navigate and explore complex structured data directly within VS Code.
 
 ---
